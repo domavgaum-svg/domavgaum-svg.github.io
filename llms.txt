@@ -1,24 +1,21 @@
-# Adham Tamer — Business Software & Data Developer
+# Adham Tamer — Business Software Developer Portfolio
 
-> Personal portfolio of Adham Tamer (Egypt): Excel & CSV Data Cleaning, Inventory & Sales Reporting, React/TypeScript Dashboards, Electron/SQLite Desktop POS, and Flutter Offline-First Apps.
+> Personal portfolio of Adham Tamer (أدهم تامر), Business Software Developer based in Giza, Egypt specializing in Excel & CSV automation, sales/inventory reporting, React/Electron desktop apps, and Flutter offline-first mobile applications.
 
-## Core Services
-- Excel & CSV Data Cleaning and Deduplication
-- Inventory Tracking & Sales Reporting Workbooks (Microsoft Excel)
-- Responsive Web Interfaces & Admin Dashboards (React, TypeScript, Vanilla JS)
-- Offline-First POS & Mobile Applications (Electron + SQLite, Flutter)
+## Live Links
+- [Personal Portfolio (Workshop Ledger)](https://domavgaum-svg.github.io/): Bilingual AR/EN, Light/Dark mode portfolio.
+- [GitHub Profile](https://github.com/domavgaum-svg): Source code repositories and documentation.
 
-## Featured Personal Projects
-- Excel & CSV Data Cleaner (Python, FastAPI, Pandas, JavaScript)
-- Nuqta POS (Electron, React, TypeScript, SQLite Desktop POS)
-- Yomia POS (Flutter Offline-First Mobile Sales & Inventory App)
-- Excel Inventory & Sales Reporting Workbook (Synthetic Retail Dataset)
-- Arabic & English Typing Trainer PWA (Offline RTL/LTR Web App)
+## Projects
+- [Excel & CSV Data Cleaner](https://github.com/domavgaum-svg/excel-csv-data-cleaner): FastAPI + Pandas web app for cleaning, deduplicating, and merging Arabic/English spreadsheets.
+- [Nuqta POS Desktop](https://github.com/domavgaum-svg/nuqta-pos-desktop): Electron + React + TypeScript + SQLite offline POS and restaurant management system.
+- [Yomia POS Mobile](https://github.com/domavgaum-svg/yomia-pos-flutter): Flutter + Dart offline-first mobile POS and inventory app.
+- [Offline Typing Trainer PWA](https://domavgaum-svg.github.io/offline-typing-trainer-pwa/): Zero-dependency offline Arabic/English typing trainer.
 
-## Contact & Verified Freelance Profiles
+## Contact & Profiles
 - Email: domavgaum@gmail.com
-- Nafezly: https://nafezly.com/u/Adham_Tamer
-- Kafiil: https://kafiil.com/u/adham_tamer2
-- Upwork: https://www.upwork.com/freelancers/~01e995c3bd21d2c6ba
-- Freelancer: https://www.freelancer.com/u/adhamt3
-- Contra: https://contra.com/adham_tamer_2yc1zcxq/about
+- [Nafezly](https://nafezly.com/u/Adham_Tamer)
+- [Kafiil](https://kafiil.com/u/adham_tamer2)
+- [Upwork](https://www.upwork.com/freelancers/~01e995c3bd21d2c6ba)
+- [Freelancer](https://www.freelancer.com/u/adhamt3)
+- [Contra](https://contra.com/adham_tamer_2yc1zcxq/about)

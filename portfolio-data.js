@@ -4,7 +4,7 @@
 // ==========================================================================
 
 window.DEFAULT_PORTFOLIO_DATA = {
-  dataVersion: 3,
+  dataVersion: 4,
   profile: {
     brandMark: "أ ت",
     name: "أدهم تامر",
@@ -125,8 +125,8 @@ window.DEFAULT_PORTFOLIO_DATA = {
         "حماية من حقن الصيغ وتصدير ملفات جاهزة مباشرة لـ Excel العربي."
       ],
       tags: ["Python", "Pandas", "FastAPI", "Excel/CSV", "JavaScript"],
-      link: "https://nafezly.com/service/116103",
-      linkLabel: "معاينة الخدمة على نفذلي"
+      link: "https://github.com/domavgaum-svg/excel-csv-data-cleaner",
+      linkLabel: "استعراض المشروع والكود على GitHub"
     },
     {
       id: "proj-2",
@@ -144,8 +144,8 @@ window.DEFAULT_PORTFOLIO_DATA = {
         "قاعدة بيانات محلية SQLite لضمان العمل المستمر بدون إنترنت."
       ],
       tags: ["Electron", "React", "TypeScript", "SQLite", "POS"],
-      link: "",
-      linkLabel: ""
+      link: "https://github.com/domavgaum-svg/nuqta-pos-desktop",
+      linkLabel: "استعراض المشروع والكود على GitHub"
     },
     {
       id: "proj-3",
@@ -163,8 +163,8 @@ window.DEFAULT_PORTFOLIO_DATA = {
         "تصميم موبايل عربي متجاوب وسهل الاستخدام اليومي."
       ],
       tags: ["Flutter", "Dart", "Offline-First", "Inventory", "Mobile UI"],
-      link: "",
-      linkLabel: ""
+      link: "https://github.com/domavgaum-svg/yomia-pos-flutter",
+      linkLabel: "استعراض المشروع والكود على GitHub"
     },
     {
       id: "proj-4",
@@ -201,8 +201,8 @@ window.DEFAULT_PORTFOLIO_DATA = {
         "إحصاءات لحظية لسرعة الكتابة ونسبة الدقة."
       ],
       tags: ["PWA", "HTML5", "CSS3", "JavaScript", "RTL/LTR"],
-      link: "",
-      linkLabel: ""
+      link: "https://domavgaum-svg.github.io/offline-typing-trainer-pwa/",
+      linkLabel: "تجربة التطبيق مباشرة أونلاين"
     }
   ],
 
@@ -212,6 +212,7 @@ window.DEFAULT_PORTFOLIO_DATA = {
     email: "domavgaum@gmail.com",
     whatsapp: "",
     platforms: [
+      { id: "pl-0", name: "GitHub", url: "https://github.com/domavgaum-svg" },
       { id: "pl-1", name: "نفذلي (Nafezly)", url: "https://nafezly.com/u/Adham_Tamer" },
       { id: "pl-2", name: "كاف (Kafiil)", url: "https://kafiil.com/u/adham_tamer2" },
       { id: "pl-3", name: "Upwork", url: "https://www.upwork.com/freelancers/~01e995c3bd21d2c6ba" },
@@ -311,7 +312,7 @@ window.PORTFOLIO_EN = {
       solution: "Built a FastAPI + Pandas web app that inspects uploaded files, suggests synonym column mappings, normalizes formats, and exports clean files.",
       fullDesc: "Independent personal demonstration project using synthetic datasets.",
       features: ["Automatic synonym column mapping & custom duplicate subset selection.", "Phone, Arabic/ISO date, currency, and email normalization.", "Formula-injection protection and instant XLSX, UTF-8 CSV, and JSON export."],
-      linkLabel: "View Service on Nafezly"
+      linkLabel: "View Repo on GitHub"
     },
     {
       id: "proj-2", category: "Desktop POS App", title: "Nuqta POS — Desktop Point of Sale",
@@ -320,7 +321,7 @@ window.PORTFOLIO_EN = {
       solution: "Developed an Electron + React + TypeScript desktop app backed by local SQLite for instant checkout, table floor plans, and structured invoices.",
       fullDesc: "Independent personal project, not a commercial client delivery.",
       features: ["Fast POS checkout with catalog, discounts, and invoice management.", "Restaurant floor layout and 80mm receipt formatting.", "Local SQLite database for 100% offline reliability."],
-      linkLabel: ""
+      linkLabel: "View Repo on GitHub"
     },
     {
       id: "proj-3", category: "Flutter Mobile App", title: "Yomia POS — Sales & Inventory Mobile App",
@@ -329,7 +330,7 @@ window.PORTFOLIO_EN = {
       solution: "Built a responsive Arabic RTL Flutter app with daily KPI dashboard, POS checkout, product management, and local inventory tracking.",
       fullDesc: "Independent personal project, not a commercial client delivery.",
       features: ["Daily sales dashboard and quick mobile checkout screens.", "Local product catalog and real-time stock tracking offline.", "Clean, responsive Arabic RTL mobile interface."],
-      linkLabel: ""
+      linkLabel: "View Repo on GitHub"
     },
     {
       id: "proj-4", category: "Excel Business Reporting", title: "Excel Inventory & Sales Reporting Workbook",
@@ -347,7 +348,7 @@ window.PORTFOLIO_EN = {
       solution: "Built a lightweight Vanilla JS Progressive Web App that works completely offline and tracks WPM and accuracy in real time.",
       fullDesc: "Independent personal project demonstrating clean offline-first web engineering.",
       features: ["Full offline support via Service Worker & LocalStorage.", "Seamless Arabic (RTL) and English (LTR) switching.", "Real-time WPM speed and accuracy statistics."],
-      linkLabel: ""
+      linkLabel: "Open Live Demo"
     }
   ],
   contact: {
