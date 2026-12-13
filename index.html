@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>أدهم تامر | مطوّر حلول برمجية — Excel · React · Flutter</title>
+  <meta name="description" content="البورتفوليو الشخصي لأدهم تامر — تنظيف وتنظيم بيانات Excel وCSV، تقارير المبيعات والمخزون، وتطبيقات React وElectron وFlutter.">
+  <meta name="theme-color" content="#4B5D46">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="أدهم تامر | مطوّر حلول برمجية وأدوات أعمال">
+  <meta property="og:description" content="تنظيف وتنظيم ملفات Excel وCSV، تقارير المبيعات والمخزون، وتطبيقات React وElectron وFlutter.">
+  <meta property="og:image" content="assets/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="أدهم تامر | مطوّر حلول برمجية — Excel · React · Flutter">
+  <meta name="twitter:description" content="تنظيف وتنظيم ملفات Excel وCSV، تقارير المبيعات والمخزون، وتطبيقات React وElectron وFlutter.">
+  <meta name="twitter:image" content="assets/og-cover.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Adham Tamer",
+    "alternateName": "أدهم تامر",
+    "jobTitle": "Business Software Developer | Excel, React & Flutter",
+    "email": "mailto:domavgaum@gmail.com",
+    "address": { "@type": "PostalAddress", "addressCountry": "EG" },
+    "sameAs": [
+      "https://nafezly.com/u/Adham_Tamer",
+      "https://kafiil.com/u/adham_tamer2",
+      "https://www.upwork.com/freelancers/~01e995c3bd21d2c6ba",
+      "https://www.freelancer.com/u/adhamt3",
+      "https://contra.com/adham_tamer_2yc1zcxq/about"
+    ]
+  }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='%234B5D46' stroke='%23C6A66A' stroke-width='3'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='25' fill='%23FCFAF4'%3EAT%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="#mainContent" class="skip-link">تخطّ إلى المحتوى الرئيسي</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <noscript><div class="noscript-banner">يرجى تفعيل JavaScript لعرض كامل المميزات التفاعلية ومعرض المشاريع.</div></noscript>
+  <!-- Sticky Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand">
+        <span class="brand-mark" id="brandMark" aria-hidden="true">أ ت</span>
+        <span class="brand-text" id="brandName">أدهم تامر</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="التنقل الرئيسي">
+        <a href="#hero" class="nav-link active" data-i18n="navHome">الرئيسية</a>
+        <a href="#projects" class="nav-link" data-nav-section="projects" data-i18n="navProjects">أعمالي</a>
+        <a href="#services" class="nav-link" data-nav-section="services" data-i18n="navServices">الخدمات</a>
+        <a href="#about" class="nav-link" data-nav-section="about" data-i18n="navAbout">عنّي</a>
+        <a href="#contact" class="nav-link" data-nav-section="contact" data-i18n="navContact">تواصل</a>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Hidden by default for public visitors; shown only with ?edit=1 or Ctrl+Shift+E -->
+        <button id="editModeBtn" class="edit-toggle" type="button" hidden title="تفعيل وضع التعديل">
+          <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 1 1 3 3L7 19l-4 1 1-4Z"/></svg>
+          <span id="editModeLabel">وضع التعديل</span>
+        </button>
+        <button id="langToggle" class="theme-toggle" type="button" title="تبديل اللغة عربي / إنجليزي">
+          <span id="langLabel">EN</span>
+        </button>
+        <button id="themeToggle" class="theme-toggle" type="button" title="تبديل الوضع الفاتح والداكن">
+          <svg class="ui-icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="ui-icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <span class="theme-label" id="themeLabel">داكن</span>
+        </button>
+        <button id="menuToggle" class="menu-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Edit Mode Top Ribbon (Hidden by default; appears only when Edit Mode is active) -->
+  <div class="cms-bar" id="cmsBar" hidden>
+    <div class="container cms-bar-inner">
+      <div class="cms-status">
+        <strong>وضع التعديل الحر مفعّل</strong>
+        <span>كل تعديل يُحفظ تلقائيًا في متصفحك — صدّر <bdi dir="ltr">portfolio-data.js</bdi> قبل النشر لجعل التغييرات دائمة.</span>
+      </div>
+      <div class="cms-bar-actions">
+        <button type="button" class="cms-btn cms-btn-primary" id="openCmsDrawerBtn">لوحة التحكم الكاملة</button>
+        <button type="button" class="cms-btn" id="quickAddProjectBtn">+ مشروع جديد</button>
+        <button type="button" class="cms-btn" id="exportDataJsBtn">تصدير portfolio-data.js</button>
+        <button type="button" class="cms-btn" id="exportJsonBtn">نسخ احتياطي JSON</button>
+        <label class="cms-btn" for="importJsonInput">استيراد JSON</label>
+        <input type="file" id="importJsonInput" accept="application/json" hidden>
+        <button type="button" class="cms-btn cms-btn-danger" id="resetDataBtn">استعادة الافتراضي</button>
+      </div>
+    </div>
+  </div>
+
+  <main id="mainContent">
+    <!-- Hero Section (Static SEO fallback hydrated dynamically by script.js) -->
+    <section id="hero" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow">
+            <span class="status-dot"></span>
+            <span id="heroAvailability">متاح لمشاريع العمل الحر والتعاون التقني</span>
+          </span>
+          <h1 class="hero-title">
+            <span id="heroGreeting">أهلًا، أنا</span> <span class="accent-text" id="heroName">أدهم تامر</span><br>
+            <span id="heroHeadline">مطوّر حلول برمجية وأدوات أعمال</span>
+            <span class="hero-stack-line accent-text" id="heroHeadlineAccent" dir="ltr">Excel · React · Flutter</span>
+          </h1>
+          <div class="hero-ledger-rule" aria-hidden="true">
+            <span class="hero-rule-line"></span>
+            <span class="hero-rule-dot"></span>
+          </div>
+          <p class="hero-subtitle" id="heroSubtitle">أحوّل ملفات Excel الفوضوية إلى تقارير جاهزة للقرار، وأبني تطبيقات مبيعات ومخزون وواجهات ويب سريعة تدعم العربية والإنجليزية بوضوح ودقة.</p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary" data-i18n="ctaProjects">استعرض أعمالي</a>
+            <a href="#contact" class="btn btn-secondary" data-i18n="ctaContact">تواصل معي</a>
+            <button type="button" class="btn btn-outline edit-only-inline" id="editHeroQuickBtn">تعديل البيانات الأساسية</button>
+          </div>
+          <div class="hero-metrics" id="heroMetrics"></div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="avatar-card">
+            <div class="avatar-ring" id="avatarContainer"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section section-alt" data-section="about">
+      <div class="container">
+        <div class="section-header-row">
+          <div class="section-header">
+            <span class="section-tag">نبذة عني</span>
+            <h2>خبرة عملية في حلول الأعمال والبيانات</h2>
+          </div>
+          <button type="button" class="cms-btn edit-only-inline" data-open-tab="profile">تعديل النبذة</button>
+        </div>
+        <div class="about-grid">
+          <div class="about-card" id="aboutParagraphs"></div>
+          <div class="highlights-grid" id="aboutHighlights"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section" data-section="services">
+      <div class="container">
+        <div class="section-header-row">
+          <div class="section-header">
+            <span class="section-tag">الخدمات</span>
+            <h2>كيف يمكنني مساعدتك في مشروعك؟</h2>
+          </div>
+          <button type="button" class="cms-btn cms-btn-primary edit-only-inline" data-open-tab="services">+ إضافة / تعديل خدمة</button>
+        </div>
+        <div class="services-grid" id="servicesGrid"></div>
+      </div>
+    </section>
+
+    <!-- How I Work Section -->
+    <section id="process" class="section section-alt" data-section="process">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">طريقة العمل</span>
+          <h2>خطوات واضحة من الفكرة حتى التسليم</h2>
+        </div>
+        <div class="process-grid" id="processGrid"></div>
+      </div>
+    </section>
+
+    <!-- Education Timeline -->
+    <section id="education" class="section section-alt" data-section="education">
+      <div class="container">
+        <div class="section-header-row">
+          <div class="section-header">
+            <span class="section-tag">المسيرة التعليمية</span>
+            <h2>التعليم والتأهيل الأكاديمي</h2>
+          </div>
+          <button type="button" class="cms-btn cms-btn-primary edit-only-inline" data-open-tab="education">+ إضافة تعليم / خبرة</button>
+        </div>
+        <div class="timeline" id="educationTimeline"></div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section" data-section="skills">
+      <div class="container">
+        <div class="section-header-row">
+          <div class="section-header">
+            <span class="section-tag">المهارات والتقنيات</span>
+            <h2>الأدوات التي أعمل بها يوميًا</h2>
+          </div>
+          <button type="button" class="cms-btn cms-btn-primary edit-only-inline" data-open-tab="skills">+ إضافة / حذف مهارات</button>
+        </div>
+        <div class="ledger-flow" id="ledgerFlow" aria-label="مسار تحويل البيانات إلى نظام وتقرير">
+          <div class="flow-stage" data-stage="1">
+            <div class="flow-node">
+              <span class="flow-index" dir="ltr">01</span>
+              <svg class="flow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8"/><path d="M8 17h5"/></svg>
+            </div>
+            <strong class="flow-title" data-flow-i18n="stage1Title">بيانات خام</strong>
+            <span class="flow-sub" data-flow-i18n="stage1Sub">جداول وسجلات متفرقة</span>
+          </div>
+
+          <div class="flow-bridge" aria-hidden="true">
+            <svg class="flow-svg" viewBox="0 0 76 20" fill="none">
+              <line class="flow-track-base" x1="4" y1="10" x2="66" y2="10"/>
+              <line class="flow-track-ink" x1="4" y1="10" x2="66" y2="10"/>
+              <polyline class="flow-track-head" points="60,5 67,10 60,15"/>
+              <circle class="flow-track-pin" cx="6" cy="10" r="2.6"/>
+            </svg>
+          </div>
+
+          <div class="flow-stage" data-stage="2">
+            <div class="flow-node">
+              <span class="flow-index" dir="ltr">02</span>
+              <svg class="flow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>
+            </div>
+            <strong class="flow-title" data-flow-i18n="stage2Title">معالجة وتوحيد</strong>
+            <span class="flow-sub" data-flow-i18n="stage2Sub">تنظيف وربط الأعمدة</span>
+          </div>
+
+          <div class="flow-bridge" aria-hidden="true">
+            <svg class="flow-svg" viewBox="0 0 76 20" fill="none">
+              <line class="flow-track-base" x1="4" y1="10" x2="66" y2="10"/>
+              <line class="flow-track-ink" x1="4" y1="10" x2="66" y2="10"/>
+              <polyline class="flow-track-head" points="60,5 67,10 60,15"/>
+              <circle class="flow-track-pin" cx="6" cy="10" r="2.6"/>
+            </svg>
+          </div>
+
+          <div class="flow-stage" data-stage="3">
+            <div class="flow-node">
+              <span class="flow-index" dir="ltr">03</span>
+              <svg class="flow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg>
+            </div>
+            <strong class="flow-title" data-flow-i18n="stage3Title">نظام تشغيلي</strong>
+            <span class="flow-sub" data-flow-i18n="stage3Sub">واجهات وأدوات أعمال</span>
+          </div>
+
+          <div class="flow-bridge" aria-hidden="true">
+            <svg class="flow-svg" viewBox="0 0 76 20" fill="none">
+              <line class="flow-track-base" x1="4" y1="10" x2="66" y2="10"/>
+              <line class="flow-track-ink" x1="4" y1="10" x2="66" y2="10"/>
+              <polyline class="flow-track-head" points="60,5 67,10 60,15"/>
+              <circle class="flow-track-pin" cx="6" cy="10" r="2.6"/>
+            </svg>
+          </div>
+
+          <div class="flow-stage" data-stage="4">
+            <div class="flow-node flow-node-final">
+              <span class="flow-index" dir="ltr">04</span>
+              <svg class="flow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+            </div>
+            <strong class="flow-title" data-flow-i18n="stage4Title">تقرير جاهز للقرار</strong>
+            <span class="flow-sub" data-flow-i18n="stage4Sub">مؤشرات واضحة ودقيقة</span>
+          </div>
+        </div>
+
+        <div class="skills-box">
+          <div class="chip-list" id="skillsList"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section section-alt" data-section="projects">
+      <div class="container">
+        <div class="section-header-row">
+          <div class="section-header">
+            <span class="section-tag">معرض الأعمال</span>
+            <h2>مشاريع حقيقية قابلة للاستعراض</h2>
+            <p class="section-desc">اضغط على أي مشروع لاستعراض المشكلة والحل والمميزات والتقنيات المستخدمة.</p>
+          </div>
+          <button type="button" class="cms-btn cms-btn-primary edit-only-inline" id="addProjectSectionBtn">+ إضافة مشروع جديد</button>
+        </div>
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section" data-section="contact">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-info">
+            <span class="section-tag">تواصل مباشر</span>
+            <h2 id="contactHeading"></h2>
+            <p id="contactSubheading"></p>
+            <div class="platform-pills" id="platformPills"></div>
+          </div>
+          <div class="contact-actions" id="contactActions"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="currentYear"></span> <span id="footerName">أدهم تامر</span> — جميع الحقوق محفوظة.</p>
+      <a href="#hero" class="back-top">العودة للأعلى ↑</a>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal (Case Study Format) -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-card modal-wide">
+      <button class="modal-close" id="modalClose" type="button" aria-label="إغلاق">✕</button>
+      <div class="modal-cover-wrap" id="modalCoverWrap"></div>
+      <span class="section-tag" id="modalCategory"></span>
+      <h3 id="modalTitle"></h3>
+      <div class="case-study-grid" id="modalCaseStudy"></div>
+      <p id="modalDesc"></p>
+      <div class="modal-section">
+        <h4>أبرز المميزات المنفّذة</h4>
+        <ul id="modalFeatures"></ul>
+      </div>
+      <div class="modal-section">
+        <h4>التقنيات المستخدمة</h4>
+        <div class="project-tags" id="modalTags"></div>
+      </div>
+      <div class="modal-footer-actions" id="modalLinkWrap"></div>
+    </div>
+  </div>
+
+  <!-- Add / Edit Project Modal -->
+  <div class="modal-backdrop" id="projectFormModal" role="dialog" aria-modal="true" hidden>
+    <div class="modal-card modal-wide">
+      <button class="modal-close" id="projectFormClose" type="button" aria-label="إغلاق">✕</button>
+      <h3 id="projectFormHeading">إضافة مشروع جديد</h3>
+      <form id="projectForm" class="cms-form">
+        <input type="hidden" id="pfId">
+        <div class="form-row-2">
+          <label>عنوان المشروع *<input type="text" id="pfTitle" required placeholder="مثال: لوحة مبيعات Excel"></label>
+          <label>التصنيف *<input type="text" id="pfCategory" required placeholder="مثال: تقارير Excel"></label>
+        </div>
+        <label>وصف مختصر (يظهر على البطاقة) *<textarea id="pfShortDesc" rows="2" required></textarea></label>
+        <div class="form-row-2">
+          <label>المشكلة التي يحلها المشروع<textarea id="pfProblem" rows="2" placeholder="ما المشكلة التي واجهت المستخدم؟"></textarea></label>
+          <label>الحل المنفّذ<textarea id="pfSolution" rows="2" placeholder="كيف تم تنفيذ الحل؟"></textarea></label>
+        </div>
+        <label>أبرز المميزات (كل ميزة في سطر منفصل)<textarea id="pfFeatures" rows="3" placeholder="ميزة 1&#10;ميزة 2"></textarea></label>
+        <div class="form-row-2">
+          <label>التقنيات (مفصولة بفاصلة `,`)<input type="text" id="pfTags" placeholder="Excel, Python, React"></label>
+          <label>طريقة عرض الصورة<select id="pfImageMode"><option value="top">توسيط للأعلى (مواقع وتقارير)</option><option value="mobile-frame">إطار موبايل (تطبيقات Flutter)</option><option value="center">توسيط كامل</option></select></label>
+        </div>
+        <div class="form-row-2">
+          <label>رابط المشروع / الخدمة (اختياري)<input type="url" id="pfLink" placeholder="https://..."></label>
+          <label>نص زر الرابط (مثال: معاينة الخدمة على نفذلي)<input type="text" id="pfLinkLabel" placeholder="معاينة المشروع"></label>
+        </div>
+        <div class="form-row-2">
+          <label>مسار الصورة أو رابطها<input type="text" id="pfImage" placeholder="assets/my-project.webp"></label>
+          <label>أو ارفع صورة من جهازك مباشرة<input type="file" id="pfImageFile" accept="image/*"></label>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">حفظ المشروع</button>
+          <button type="button" class="btn btn-secondary" id="projectFormCancel">إلغاء</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Full Live CMS Control Drawer -->
+  <aside class="cms-drawer-backdrop" id="cmsDrawerBackdrop" hidden>
+    <div class="cms-drawer" role="dialog" aria-modal="true" aria-label="لوحة تعديل البورتفوليو">
+      <div class="cms-drawer-header">
+        <h3>لوحة تعديل البورتفوليو</h3>
+        <button type="button" class="modal-close static-close" id="closeCmsDrawerBtn" aria-label="إغلاق">✕</button>
+      </div>
+      <div class="cms-tabs" id="cmsTabs">
+        <button type="button" class="cms-tab active" data-tab="profile">الملف الشخصي</button>
+        <button type="button" class="cms-tab" data-tab="services">الخدمات</button>
+        <button type="button" class="cms-tab" data-tab="skills">المهارات</button>
+        <button type="button" class="cms-tab" data-tab="education">التعليم والخبرة</button>
+        <button type="button" class="cms-tab" data-tab="contact">التواصل والمنصات</button>
+        <button type="button" class="cms-tab" data-tab="sections">الأقسام</button>
+      </div>
+      <div class="cms-drawer-body" id="cmsDrawerBody"></div>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="portfolio-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

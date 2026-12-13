@@ -1,0 +1,24 @@
+# Adham Tamer — Business Software & Data Developer
+
+> Personal portfolio of Adham Tamer (Egypt): Excel & CSV Data Cleaning, Inventory & Sales Reporting, React/TypeScript Dashboards, Electron/SQLite Desktop POS, and Flutter Offline-First Apps.
+
+## Core Services
+- Excel & CSV Data Cleaning and Deduplication
+- Inventory Tracking & Sales Reporting Workbooks (Microsoft Excel)
+- Responsive Web Interfaces & Admin Dashboards (React, TypeScript, Vanilla JS)
+- Offline-First POS & Mobile Applications (Electron + SQLite, Flutter)
+
+## Featured Personal Projects
+- Excel & CSV Data Cleaner (Python, FastAPI, Pandas, JavaScript)
+- Nuqta POS (Electron, React, TypeScript, SQLite Desktop POS)
+- Yomia POS (Flutter Offline-First Mobile Sales & Inventory App)
+- Excel Inventory & Sales Reporting Workbook (Synthetic Retail Dataset)
+- Arabic & English Typing Trainer PWA (Offline RTL/LTR Web App)
+
+## Contact & Verified Freelance Profiles
+- Email: domavgaum@gmail.com
+- Nafezly: https://nafezly.com/u/Adham_Tamer
+- Kafiil: https://kafiil.com/u/adham_tamer2
+- Upwork: https://www.upwork.com/freelancers/~01e995c3bd21d2c6ba
+- Freelancer: https://www.freelancer.com/u/adhamt3
+- Contra: https://contra.com/adham_tamer_2yc1zcxq/about
