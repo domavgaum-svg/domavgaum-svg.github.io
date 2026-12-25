@@ -209,7 +209,7 @@ window.DEFAULT_PORTFOLIO_DATA = {
   contact: {
     heading: "هل لديك مشروع بيانات أو تطبيق تريد تنفيذه؟",
     subheading: "تواصل معي مباشرة عبر البريد الإلكتروني أو عبر منصات العمل الحر الموثّقة لمناقشة تفاصيل مشروعك والمدة المناسبة.",
-    email: "domavgaum@gmail.com",
+    email: "adhamtamerq@gmail.com",
     whatsapp: "",
     platforms: [
       { id: "pl-0", name: "GitHub", url: "https://github.com/domavgaum-svg" },

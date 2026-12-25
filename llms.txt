@@ -13,7 +13,7 @@
 - [Offline Typing Trainer PWA](https://domavgaum-svg.github.io/offline-typing-trainer-pwa/): Zero-dependency offline Arabic/English typing trainer.
 
 ## Contact & Profiles
-- Email: domavgaum@gmail.com
+- Email: adhamtamerq@gmail.com
 - [Nafezly](https://nafezly.com/u/Adham_Tamer)
 - [Kafiil](https://kafiil.com/u/adham_tamer2)
 - [Upwork](https://www.upwork.com/freelancers/~01e995c3bd21d2c6ba)
